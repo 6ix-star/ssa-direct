@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Timur Maisuradze, SIA SixStarAudio
+// Copyright (c) 2026 SIA SixStarAudio
 // SPDX-License-Identifier: MIT
 /*
   ==============================================================================

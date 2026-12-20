@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Timur Maisuradze, SIA SixStarAudio
+// Copyright (c) 2026 SIA SixStarAudio
 // SPDX-License-Identifier: MIT
 // Lists what SSA Direct finds, opens a card and streams for a few seconds, then reports
 // the buffer, the latency it reports and the dropouts it counted.

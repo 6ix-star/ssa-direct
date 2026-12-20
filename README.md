@@ -105,7 +105,7 @@ Volt 176
 
 ## License
 
-MIT © 2026 Timur Maisuradze, SIA SixStarAudio, for this module ([LICENSE](LICENSE)). JUCE itself is under its own licence (AGPLv3 or commercial). SSA Direct uses no part of the ASIO
+MIT © 2026 SIA SixStarAudio, for this module ([LICENSE](LICENSE)). JUCE itself is under its own licence (AGPLv3 or commercial). SSA Direct uses no part of the ASIO
 SDK and no ASIO interface; ASIO is a trademark of Steinberg Media Technologies GmbH.
 
 Made by [SixStarAudio](https://sixstaraudio.com) — the home of the [PULSTAR](https://sixstaraudio.com/pulstar) DAW,
